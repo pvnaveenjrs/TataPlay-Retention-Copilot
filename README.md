@@ -18,6 +18,15 @@ The architecture is: raw synthetic exports -> cleaned CSV and SQLite tables -> f
 
 The first `generate_data.py` run printed `generated: subscribers=2415 recharges_raw=13055 tickets=150 policy_files=5`.
 
+## Interactive Dashboard
+
+The read-only Streamlit dashboard uses the existing cleaned datasets, saved model artifacts, and generated outputs. It does not rerun or modify the capstone pipeline. From the project root, install the dashboard dependencies and launch it:
+
+1. `python -m pip install -r requirements.txt`
+2. `python -m streamlit run dashboard.py`
+
+The dashboard reports missing or empty project artifacts instead of substituting sample data. Full-population churn and revenue-at-risk views use the saved churn and Ridge spend models; the generated priority list remains the saved top-15 test-cohort output. Revenue at risk is an estimated one-cycle exposure, not realized financial loss. Ticket, RAG, and retention outputs are from the project's offline mock-LLM workflows.
+
 # Part A
 
 ## Audit
