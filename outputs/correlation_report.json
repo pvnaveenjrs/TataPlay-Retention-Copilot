@@ -1,0 +1,45 @@
+{
+  "matrix": {
+    "hours_watched_per_week": {
+      "hours_watched_per_week": 1.0,
+      "hd_hours_per_week": 0.9788028063238217,
+      "sports_hours_per_week": 0.9469007133701174,
+      "monthly_recharge_inr": 0.7262010324387931
+    },
+    "hd_hours_per_week": {
+      "hours_watched_per_week": 0.9788028063238217,
+      "hd_hours_per_week": 1.0,
+      "sports_hours_per_week": 0.9266893059580039,
+      "monthly_recharge_inr": 0.7061116244477632
+    },
+    "sports_hours_per_week": {
+      "hours_watched_per_week": 0.9469007133701174,
+      "hd_hours_per_week": 0.9266893059580039,
+      "sports_hours_per_week": 1.0,
+      "monthly_recharge_inr": 0.6884056371218215
+    },
+    "monthly_recharge_inr": {
+      "hours_watched_per_week": 0.7262010324387931,
+      "hd_hours_per_week": 0.7061116244477632,
+      "sports_hours_per_week": 0.6884056371218215,
+      "monthly_recharge_inr": 1.0
+    }
+  },
+  "pairs_above_0.9": [
+    {
+      "feature_1": "hours_watched_per_week",
+      "feature_2": "hd_hours_per_week",
+      "correlation": 0.9788028063238217
+    },
+    {
+      "feature_1": "hours_watched_per_week",
+      "feature_2": "sports_hours_per_week",
+      "correlation": 0.9469007133701174
+    },
+    {
+      "feature_1": "hd_hours_per_week",
+      "feature_2": "sports_hours_per_week",
+      "correlation": 0.9266893059580039
+    }
+  ]
+}
